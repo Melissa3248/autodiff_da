@@ -1,0 +1,44 @@
+*.pt
+*.npy
+out/
+C_matrices/
+*.npy
+*.pt
+results/
+temp_job/
+data/
+initial_coefs/
+results2/
+results3/
+MSL96_forecasts/*.pt
+MSL96_initial_coefs/
+GLV_temp_job/
+archive/
+CW_temp_job/
+L96_temp_job/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+examples/.ipynb_checkpoints/
+examples/.l96*
+torchEnKF/.ipynb_checkpoints/
+
+# QG simulation output (snapshots + SLURM logs); already covered by data/ above
+QG/data/
+QG/.cupy_cache/
+
+
+# Raw simulation snapshots. *.npy and *.pt were already covered; *.npz was not,
+# which left QG/models/pair_run/ (602 files, 86 MB) staged for commit.
+*.npz
+
+# SLURM job scripts, logs and job-ID bookkeeping (QG/models/jobs/ alone is ~14.5k files)
+QG/models/jobs/
+logs/
+*.out
+*.log
+*.ids
+*.bak
+
+# editor swap files
+*.sw[op]
